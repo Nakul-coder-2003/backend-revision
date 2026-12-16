@@ -1,4 +1,4 @@
-import userModel from "../../../revision/src/models/userModel.js";
+import userModel from "../models/userModel.js"
 import bcrypt from "bcrypt";
 import generateToken from "../config/token.js";
 

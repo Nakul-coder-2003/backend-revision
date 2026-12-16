@@ -1,6 +1,6 @@
 import jwt from "jsonwebtoken"
 
-export const isAuthenticated = async(req,res,next) => {
+const isAuth = async(req,res,next) => {
     try {
         const token = req.cookies.token;
 
@@ -17,3 +17,5 @@ export const isAuthenticated = async(req,res,next) => {
         return res.status(401).json({message:"Invalid aur unexpected token!"})
     }
 }
+
+export default isAuth;
